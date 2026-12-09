@@ -1,7 +1,7 @@
 import { printComplexityOfSolution } from "../../0commonFunctions/printComplexities.js";
 
 // Given a number and we have find the binary representation of it
-let n = 29;
+let n = 11;
 
 function reverseString(s) {
   let arr = s.split("");
